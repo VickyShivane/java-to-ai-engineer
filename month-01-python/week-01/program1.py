@@ -1,0 +1,8 @@
+print("Name: Vivek")
+print("Current Role: Java Backend Engineer")
+print("Experience: 4 Years")
+print("Current Technology: Java, Spring Boot")
+print("Target Role: AI Engineer")
+print("Learning Language: Python")
+print("")
+print("My AI Engineering Journey Starts Today!")
